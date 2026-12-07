@@ -33,7 +33,7 @@ Features:
 ## Is my file the real one?
 Check the SHA-256 of the APK. It must be:
 
-`0c8a63c924292b2208ec4657d786f59a10a8796456775ca39b36eac05bccc40a`
+`d4c3eb84ebecd4ce1e09bfd74771bcac88f04365fe45b52c8c1c46f8a7fd90af`
 
 ## Rules
 - Free. No ads, no paywall, no shortlinks.
