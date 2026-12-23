@@ -42,3 +42,9 @@ Each release lists the SHA-256 of its APK. Your file must match it.
 - Bugs in the HUD mod: report here (Issues), **not** to khorne-hub.
 
 gu-native is owned by khorne-hub and is not open source. This repository contains no gu-native source code.
+
+## Contact / Kontak
+
+Ada kendala atau mau tanya langsung? Hubungi saya di Discord: **npc7025** atau Facebook: https://www.facebook.com/share/1DLCb3aWps/ Sertakan screenshot dan file log-nya biar cepat ketahuan masalahnya.
+
+Having trouble or want to ask directly? Message me on Discord: **npc7025** or Facebook: https://www.facebook.com/share/1DLCb3aWps/ Please include a screenshot and your log file so we can pin down the issue quickly.
