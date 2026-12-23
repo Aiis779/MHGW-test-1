@@ -4,7 +4,7 @@
 All credit for gu-native goes to khorne-hub. Shared with khorne-hub's permission.
 Official gu-native downloads: https://github.com/khorne-hub/gu-native/releases
 
-Wilds HUD mod: Aiis & G
+Wilds HUD mod: G.Aiis
 
 ---
 
